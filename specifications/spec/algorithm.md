@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Identity Card Number (NID) (Bangladesh)"
 identifier: bangladesh-national-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -123,5 +123,5 @@ function check_digits(s, lengths):
 
 ## Source
 
-The reference implementation is section `bangladesh-national-identity-card` of `generator/defs/bangladesh-national-identity-card/defs/rust.rs` in the Rust
+The reference implementation is section `bangladesh-national-identity-card` of `bangladesh-national-identity-card/defs/rust.rs` in the Rust
 generator, emitted as the crate [`bangladesh-national-identity-card`](https://github.com/publicprojects-io/bangladesh-national-identity-card/tree/main/implementations/rust).

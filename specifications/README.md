@@ -1,7 +1,7 @@
 ---
 title: "bangladesh-national-identity-card-with-specifications"
 identifier: bangladesh-national-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

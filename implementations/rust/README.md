@@ -31,7 +31,7 @@ whether it was issued, and to whom.
 
 ```toml
 [dependencies]
-bangladesh-national-identity-card = "0.1.0"
+bangladesh-national-identity-card = "0.1.1"
 ```
 
 The minimum supported Rust version is 1.100.

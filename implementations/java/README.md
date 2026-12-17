@@ -36,14 +36,14 @@ Maven:
 <dependency>
   <groupId>io.publicprojects</groupId>
   <artifactId>bangladesh-national-identity-card-with-java</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
 </dependency>
 ```
 
 Gradle:
 
 ```kotlin
-implementation("io.publicprojects:bangladesh-national-identity-card-with-java:0.1.0")
+implementation("io.publicprojects:bangladesh-national-identity-card-with-java:0.1.1")
 ```
 
 The package needs Java 17 or later. Its Java package is `io.publicprojects.bangladesh_national_identity_card` (the JPMS module has the same name), so it can be used alongside the other identifier packages of this family.

@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Identity Card Number (NID) (Bangladesh)"
 identifier: bangladesh-national-identity-card
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Identity Card Number (NID) — জাতীয় পরিচয়পত্র নম্বর (Jatiyo Porichoypotro Nombor) |
 | Country | Bangladesh (বাংলাদেশ (Bāṃlādēśa)), ISO 3166 code `BD` |
 | Slug | `bangladesh-national-identity-card` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`bangladesh-national-identity-card`](https://github.com/publicprojects-io/bangladesh-national-identity-card/tree/main/implementations/rust) (Rust) |
 
