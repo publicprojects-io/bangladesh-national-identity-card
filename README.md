@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/bangladesh-national-identity-card-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/bangladesh-national-identity-card-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/bangladesh-national-identity-card-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [National identity card (Bangladesh)](https://en.wikipedia.org/wiki/National_identity_card_(Bangladesh))
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`bangladesh-national-identity-card-c`](bangladesh-national-identity-card-c/) | [README](bangladesh-national-identity-card-c/README.md) | [spec](bangladesh-national-identity-card-c/spec/index.md) |
-| C++ | [`bangladesh-national-identity-card-cpp`](bangladesh-national-identity-card-cpp/) | [README](bangladesh-national-identity-card-cpp/README.md) | [spec](bangladesh-national-identity-card-cpp/spec/index.md) |
-| C# | [`bangladesh-national-identity-card-csharp`](bangladesh-national-identity-card-csharp/) | [README](bangladesh-national-identity-card-csharp/README.md) | [spec](bangladesh-national-identity-card-csharp/spec/index.md) |
-| Elixir | [`bangladesh-national-identity-card-elixir`](bangladesh-national-identity-card-elixir/) | [README](bangladesh-national-identity-card-elixir/README.md) | [spec](bangladesh-national-identity-card-elixir/spec/index.md) |
-| Go | [`bangladesh-national-identity-card-go`](bangladesh-national-identity-card-go/) | [README](bangladesh-national-identity-card-go/README.md) | [spec](bangladesh-national-identity-card-go/spec/index.md) |
-| Java | [`bangladesh-national-identity-card-java`](bangladesh-national-identity-card-java/) | [README](bangladesh-national-identity-card-java/README.md) | [spec](bangladesh-national-identity-card-java/spec/index.md) |
-| JavaScript | [`bangladesh-national-identity-card-javascript`](bangladesh-national-identity-card-javascript/) | [README](bangladesh-national-identity-card-javascript/README.md) | [spec](bangladesh-national-identity-card-javascript/spec/index.md) |
-| Kotlin | [`bangladesh-national-identity-card-kotlin`](bangladesh-national-identity-card-kotlin/) | [README](bangladesh-national-identity-card-kotlin/README.md) | [spec](bangladesh-national-identity-card-kotlin/spec/index.md) |
-| PHP | [`bangladesh-national-identity-card-php`](bangladesh-national-identity-card-php/) | [README](bangladesh-national-identity-card-php/README.md) | [spec](bangladesh-national-identity-card-php/spec/index.md) |
-| Python | [`bangladesh-national-identity-card-python`](bangladesh-national-identity-card-python/) | [README](bangladesh-national-identity-card-python/README.md) | [spec](bangladesh-national-identity-card-python/spec/index.md) |
-| Ruby | [`bangladesh-national-identity-card-ruby`](bangladesh-national-identity-card-ruby/) | [README](bangladesh-national-identity-card-ruby/README.md) | [spec](bangladesh-national-identity-card-ruby/spec/index.md) |
-| Rust | [`bangladesh-national-identity-card-rust`](bangladesh-national-identity-card-rust/) | [README](bangladesh-national-identity-card-rust/README.md) | [spec](bangladesh-national-identity-card-rust/spec/index.md) |
-| Swift | [`bangladesh-national-identity-card-swift`](bangladesh-national-identity-card-swift/) | [README](bangladesh-national-identity-card-swift/README.md) | [spec](bangladesh-national-identity-card-swift/spec/index.md) |
-| TypeScript | [`bangladesh-national-identity-card-typescript`](bangladesh-national-identity-card-typescript/) | [README](bangladesh-national-identity-card-typescript/README.md) | [spec](bangladesh-national-identity-card-typescript/spec/index.md) |
-| Zig | [`bangladesh-national-identity-card-zig`](bangladesh-national-identity-card-zig/) | [README](bangladesh-national-identity-card-zig/README.md) | [spec](bangladesh-national-identity-card-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/bangladesh-national-identity-card`](https://github.com/publicprojects-io/bangladesh-national-identity-card),
+administered by the `publicprojects-io/bangladesh-national-identity-card-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

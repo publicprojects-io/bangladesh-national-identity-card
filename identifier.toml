@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "bangladesh-national-identity-card"
+crate = "bangladesh-national-identity-card"
+owner_team = "publicprojects-io/bangladesh-national-identity-card-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "বাংলাদেশ (Bāṃlādēśa)"
+name_en = "Bangladesh"
+iso = "BD"
+
+[identifier]
+name = "জাতীয় পরিচয়পত্র নম্বর (Jatiyo Porichoypotro Nombor)"
+name_en = "National Identity Card Number (NID)"
+reference_title = "National identity card (Bangladesh)"
+reference_url = "https://en.wikipedia.org/wiki/National_identity_card_(Bangladesh)"
+description = "Three lengths are in use: 13 digits on the older laminated cards, 17 digits (the 13-digit number with the four-digit year of birth in front) and 10 digits on the smart card since 2016, nine of them random and the last a check digit whose algorithm is not published. Accept all three lengths."
+where_found = "Printed on the National ID card (smart card or laminated card), and asked for to register a SIM card, open a bank account or apply for a passport."
+format = "Three lengths are in use: 13 digits on the older laminated cards, 17 digits (the 13-digit number with the four-digit year of birth in front) and 10 digits on the smart card since 2016, nine of them random and the last a check digit whose algorithm is not published. Accept all three lengths."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"
